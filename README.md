@@ -5,7 +5,7 @@ A tiny sandbox repo for trying out the GitHub PR workflow with Claude Code.
 ## What is this?
 
 This repo doesn't do anything. It exists so you can practice cloning, branching,
-commiting changes, and opening pull requests without touching real project code.
+committing changes, and opening pull requests without touching real project code.
 
 ## Usage
 
